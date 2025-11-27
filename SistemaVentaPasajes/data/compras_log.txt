@@ -1,0 +1,2 @@
+2025-11-27 04:39:50 - Boleto: BOL-E7EABAF0 - Pasajero: Dany Ronaldo Mureil Herencia - Asiento: 32 - Guardado: SÍ
+2025-11-27 04:41:01 - Boleto: BOL-13E7D590 - Pasajero: hola mundo - Asiento: 29 - Guardado: SÍ

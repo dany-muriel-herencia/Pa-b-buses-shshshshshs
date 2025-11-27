@@ -1,0 +1,6 @@
+id,origen,destino,fecha,hora,precio,bus,asientos_disponibles,asientos_totales
+V01,Lima,Arequipa,2025-12-25,08:00,50.00,Volvo 9700,15,40
+V02,Lima,Arequipa,2025-12-25,14:00,55.00,Mercedes-Benz O500,8,40
+V03,Arequipa,Lima,2025-12-26,09:00,50.00,Scania K410,20,40
+V04,Lima,Cusco,2025-12-27,22:00,80.00,Volvo 9700,12,40
+V05,Cusco,Lima,2025-12-28,23:00,80.00,Mercedes-Benz O500,18,40

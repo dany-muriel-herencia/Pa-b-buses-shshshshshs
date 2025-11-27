@@ -1,0 +1,2 @@
+nombre,email,password,rol,nivel,puntos,fecha_registro
+Admin Test,admin@test.com,123456,Cliente,Bronce,0,2025-11-25

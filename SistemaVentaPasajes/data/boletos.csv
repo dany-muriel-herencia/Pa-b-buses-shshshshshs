@@ -1,0 +1,4 @@
+codigo,viaje_id,asiento,pasajero,dni,email,precio,fecha_compra,estado
+BOL-ED753507,V01,34,"sdns asasas asasaqs asas",3212121,danymurielherencia@gmail.com,50,"2025-11-26 04:49:55",Confirmado
+BOL-E7EABAF0,V01,32,"Dany Ronaldo Mureil Herencia",60324932,drmurielh@unjbg.edu.pe,50,"2025-11-27 04:39:50",Confirmado
+BOL-13E7D590,V02,29,"hola mundo",13221212,ronaldomurielherencia@gmail.com,50,"2025-11-27 04:41:01",Confirmado

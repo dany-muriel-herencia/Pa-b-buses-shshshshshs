@@ -1,0 +1,4 @@
+usuario,password,nombre,rol,fecha_registro,estado
+admin,1234,Administrador General,Administrador,2025-11-25,Activo
+cajero,1234,Juan Pérez,Cajero,2025-11-25,Activo
+chofer,1234,Carlos Rojas,Conductor,2025-11-25,Activo
